@@ -1,0 +1,389 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Artelab Estudio — juego, arte y educación. Clases de pintura, plastilina y talleres creativos." />
+    <title>Artelab Estudio — Juego, arte y educación</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Raleway:ital,wght@0,400;0,500;0,600;0,700;0,800;1,500;1,600&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="icon" href="assets/logo.png" type="image/png" />
+  </head>
+  <body>
+    <canvas id="bg-canvas" class="bg-canvas" aria-hidden="true"></canvas>
+    <div class="paint-splash splash-a" aria-hidden="true"></div>
+    <div class="paint-splash splash-b" aria-hidden="true"></div>
+
+    <header class="topbar">
+      <a class="brand" href="#inicio" aria-label="Artelab Estudio inicio">
+        <img src="assets/logo.png" alt="Artelab — Juego, arte y educación" class="brand-logo" width="72" height="72" />
+        <span class="brand-text"><b>ARTE</b><em>LAB</em></span>
+      </a>
+      <button class="menu-toggle" aria-label="Abrir menú" aria-expanded="false">
+        <span></span><span></span>
+      </button>
+      <nav class="nav-links" aria-label="Navegación principal">
+        <a href="#somos">El estudio</a>
+        <a href="#video">Video</a>
+        <a href="#actividades">Actividades</a>
+        <a href="#galeria">Galería</a>
+        <a href="tree/">Links</a>
+        <a class="nav-cta" href="#contacto">Reservar <span>↗</span></a>
+      </nav>
+    </header>
+
+    <main>
+      <section id="inicio" class="hero">
+        <canvas id="paint-trail" class="paint-trail" aria-hidden="true"></canvas>
+        <div class="hero-copy reveal">
+          <p class="eyebrow"><span></span> Estudio creativo · Vía a la Costa</p>
+          <h1>Crea, juega<br />y <em>sueña en grande.</em></h1>
+          <p class="intro">
+            ArteLab es un espacio de juego, arte y educación donde los peques imaginan, experimentan y se manchan las manos de color.
+          </p>
+          <div class="hero-actions">
+            <a class="round-link" href="#actividades">Ver actividades <span>↓</span></a>
+            <a class="ghost-link" href="https://wa.me/593990345149" target="_blank" rel="noreferrer">WhatsApp</a>
+          </div>
+        </div>
+        <div class="hero-art reveal" aria-hidden="true">
+          <div class="blob blob-orange float-a"></div>
+          <div class="blob blob-pink float-b"></div>
+          <div class="blob blob-yellow float-c"></div>
+          <div class="blob blob-teal float-d"></div>
+          <img src="assets/logo.png" alt="" class="hero-logo-mark" />
+          <p class="art-caption">PLAY<br />WITH<br />COLOR</p>
+        </div>
+        <div class="hero-bottom">
+          <span>Mueve el puntero y pinta</span>
+          <span>01 — 05</span>
+        </div>
+      </section>
+
+      <section id="somos" class="manifesto section-pad">
+        <div class="section-tag">01 / EL ESTUDIO</div>
+        <div class="manifesto-body reveal">
+          <div class="manifesto-main">
+            <p class="kicker">No enseñamos a pintar perfecto.</p>
+            <h2>Hacemos espacio<br />para <em>crear sin miedo.</em></h2>
+            <figure class="estudio-photo reveal">
+              <img
+                src="assets/estudio-martin.png"
+                alt="Niño mostrando su florero artístico con el nombre Martin"
+                loading="lazy"
+              />
+              <figcaption>Cada obra cuenta una historia.</figcaption>
+            </figure>
+          </div>
+          <div class="manifesto-side">
+            <p>
+              En Artelab Estudio los peques aprenden mientras crean, imaginan y se divierten en un ambiente lleno de arte, juegos y mucha inspiración.
+            </p>
+            <a href="https://www.instagram.com/artelab.estudio" target="_blank" rel="noreferrer">
+              @artelab.estudio <span>↗</span>
+            </a>
+            <figure class="estudio-side-photo reveal">
+              <div class="side-deco" aria-hidden="true">
+                <span class="deco-blob d1"></span>
+                <span class="deco-blob d2"></span>
+                <span class="deco-star"></span>
+              </div>
+              <img
+                src="assets/estudio-sketchbook.png"
+                alt="Niño mostrando su sketchbook con dibujos de Avengers"
+                loading="lazy"
+              />
+              <figcaption>Crear sin miedo.</figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <section id="video" class="video-section section-pad">
+        <div class="section-heading">
+          <div class="section-tag">02 / MÍRANOS CREAR</div>
+          <p>Un vistazo al<br />universo Artelab.</p>
+        </div>
+        <div class="video-duo reveal">
+          <div class="video-shell">
+            <div class="video-frame">
+              <video
+                class="studio-video"
+                controls
+                playsinline
+                preload="metadata"
+                poster="assets/galeria-plastilina.png"
+              >
+                <source src="assets/artlab.mp4" type="video/mp4" />
+                Tu navegador no soporta video HTML5.
+              </video>
+            </div>
+          </div>
+          <div class="video-shell video-animated">
+            <div class="video-frame animated-border">
+              <video
+                class="studio-video"
+                controls
+                playsinline
+                preload="metadata"
+                poster="assets/estudio-martin.png"
+              >
+                <source src="assets/crea.mp4" type="video/mp4" />
+                Tu navegador no soporta video HTML5.
+              </video>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="actividades" class="activities section-pad">
+        <div class="section-heading light">
+          <div class="section-tag">03 / ACTIVIDADES</div>
+          <p>Este sábado la<br />creatividad cobra vida.</p>
+        </div>
+
+        <article class="featured-event reveal">
+          <div class="featured-copy">
+            <p class="eyebrow light"><span></span> Cupos limitados</p>
+            <h2>¡Este sábado, la creatividad cobra vida en Artelab Estudio!</h2>
+            <p class="featured-lead">
+              Deja que tu pequeño artista elija su experiencia favorita:
+              <strong>Clase de Pintura</strong> o <strong>Clase de Plastilina</strong>.
+            </p>
+            <p>
+              Aprenderá mientras crea, imagina y se divierte en un ambiente lleno de arte, juegos y mucha inspiración.
+            </p>
+            <ul class="event-meta">
+              <li><span>📅</span> Sábado 11 de julio</li>
+              <li><span>🕥</span> 10:30 a 12:30</li>
+              <li><span>📍</span> Portal al Sol – Vía a la Costa</li>
+            </ul>
+            <div class="hero-actions">
+              <a class="contact-button compact" href="https://wa.me/593990345149?text=Hola%20Artelab%2C%20quiero%20reservar%20para%20el%20s%C3%A1bado" target="_blank" rel="noreferrer">
+                Reservar por WhatsApp <span>↗</span>
+              </a>
+              <a class="ghost-link on-dark" href="https://www.instagram.com/artelab.estudio" target="_blank" rel="noreferrer">DM Instagram</a>
+            </div>
+          </div>
+          <figure class="featured-photo">
+            <img
+              src="assets/actividad-spiderman.png"
+              alt="Niño mostrando figuras de plastilina: superhéroes y astronauta"
+              loading="lazy"
+            />
+          </figure>
+        </article>
+
+        <div class="activity-grid">
+          <article class="activity-card reveal">
+            <div class="activity-media">
+              <img src="assets/actividad-agenda.png" alt="Agenda: clase de plastilina o pintura" loading="lazy" />
+            </div>
+            <div class="activity-body">
+              <h3>Pintura o Plastilina</h3>
+              <p>Elige tu experiencia favorita y crea personajes con guía artística en grupos pequeños por edades.</p>
+              <ul>
+                <li>Sábado 11 de julio · 10:30 – 12:30</li>
+                <li>Desde $20 por clase · $65 al mes</li>
+                <li>Portal al Sol, Vía a la Costa</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="activity-card reveal">
+            <div class="activity-media">
+              <img src="assets/actividad-plastilina.png" alt="Taller de modelado en plastilina" loading="lazy" />
+            </div>
+            <div class="activity-body">
+              <h3>Modelado en Plastilina</h3>
+              <p>¡Dale forma a tu imaginación! Clases todos los sábados para dar vida a tus personajes favoritos.</p>
+              <ul>
+                <li>Grupos 4–6 y 7–9 años (10+ por abrir)</li>
+                <li>Inversión $65 · pagas las clases que asistes</li>
+                <li>Vía a la Costa</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="activity-card reveal">
+            <div class="activity-media">
+              <img src="assets/actividad-vacacionales.png" alt="Talleres vacacionales de teatro y pintura" loading="lazy" />
+            </div>
+            <div class="activity-body">
+              <h3>Talleres Vacacionales</h3>
+              <p>Teatro, pintura y técnicas mixtas, más clases en estudio o a domicilio según tu ritmo.</p>
+              <ul>
+                <li>Teatro $65 · Mar y Jue 9:00 – 10:30</li>
+                <li>Pintura $80 · Mar y Jue 10:30 – 12:30</li>
+                <li>Estudio $60 · horarios a acordar</li>
+              </ul>
+            </div>
+          </article>
+
+        </div>
+
+        <div class="acrylic-row reveal">
+          <div class="acrylic-side" aria-hidden="true">
+            <span class="acrylic-shape s1"></span>
+            <span class="acrylic-shape s2"></span>
+            <span class="acrylic-shape s3"></span>
+            <span class="acrylic-shape s4"></span>
+          </div>
+
+          <article class="activity-card acrylic-card">
+            <div class="activity-media">
+              <img src="assets/actividad-acrilica.png" alt="Taller de pintura acrílica sobre lienzo" loading="lazy" />
+            </div>
+            <div class="activity-body">
+              <h3>Pintura Acrílica sobre Lienzo</h3>
+              <p class="featured-lead compact">
+                ¡Este sábado despierta el artista que llevas dentro!
+              </p>
+              <p>
+                Crea tu propia obra en lienzo con pintura acrílica en un taller divertido y guiado, ideal para niños de 7 a 12 años. No necesitas experiencia, ¡solo ganas de crear!
+              </p>
+              <p>
+                Pintaremos al aire libre, en un espacio con sombra, rodeados de un ambiente perfecto para inspirarse y disfrutar del arte.
+              </p>
+              <ul>
+                <li>Sábado 18 de julio · 10:00 a. m. – 12:00 p. m.</li>
+                <li>Vía a la Costa, Portal al Sol</li>
+                <li>$20 (incluye todos los materiales)</li>
+                <li>Descuento si se inscriben dos personas juntas</li>
+                <li>Pueden participar en familia (hijos con padres)</li>
+                <li>Cupos limitados</li>
+              </ul>
+              <a
+                class="contact-button compact activity-cta"
+                href="https://wa.me/593990345149?text=Hola%20Artelab%2C%20quiero%20reservar%20el%20taller%20de%20pintura%20acr%C3%ADlica%20del%2018%20de%20julio"
+                target="_blank"
+                rel="noreferrer"
+              >
+                Reservar por WhatsApp <span>↗</span>
+              </a>
+            </div>
+          </article>
+
+          <div class="acrylic-side right" aria-hidden="true">
+            <span class="acrylic-shape s5"></span>
+            <span class="acrylic-shape s6"></span>
+            <span class="acrylic-shape s7"></span>
+            <span class="acrylic-shape s8"></span>
+          </div>
+        </div>
+      </section>
+
+      <section id="galeria" class="gallery section-pad">
+        <div class="gallery-head">
+          <div class="section-tag">04 / GALERÍA</div>
+          <h2>Lo que pasa<br />cuando <em>creamos.</em></h2>
+        </div>
+
+        <div class="gallery-feature reveal">
+          <div class="ig-embed-wrap">
+            <iframe
+              class="ig-embed"
+              src="https://www.instagram.com/reel/DYsw-NhxG1X/embed"
+              title="Reel de Artelab Estudio en Instagram"
+              loading="lazy"
+              allow="encrypted-media; clipboard-write; fullscreen; picture-in-picture"
+              allowfullscreen
+            ></iframe>
+            <a
+              class="ig-watch-btn"
+              href="https://www.instagram.com/reel/DYsw-NhxG1X/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFlZA=="
+              target="_blank"
+              rel="noreferrer"
+            >
+              Ver en Instagram
+            </a>
+          </div>
+          <figure class="gallery-side-photo">
+            <img
+              src="assets/galeria-cardenal.png"
+              alt="Artista mostrando ornamentos pintados con cardenales"
+              loading="lazy"
+            />
+            <figcaption>Clase de pintura</figcaption>
+          </figure>
+        </div>
+
+        <div class="gallery-grid">
+          <figure class="frame photo-frame reveal">
+            <img src="assets/galeria-plastilina.png" alt="Niña mostrando su árbol de plastilina" loading="lazy" />
+            <figcaption>Clase de Plastilina</figcaption>
+          </figure>
+          <figure class="frame photo-frame reveal">
+            <img src="assets/actividad-spiderman.png" alt="Figuras de plastilina de superhéroes" loading="lazy" />
+            <figcaption>Imaginar</figcaption>
+          </figure>
+          <figure class="frame frame-three reveal">
+            <div class="mini-paint sun-paint"><i></i><b></b></div>
+            <figcaption>Compartir</figcaption>
+          </figure>
+          <figure class="frame frame-four reveal">
+            <div class="mini-paint dot-paint"><i></i><i></i><i></i><i></i></div>
+            <figcaption>Mezclar</figcaption>
+          </figure>
+        </div>
+        <a class="instagram-link" href="https://www.instagram.com/artelab.estudio" target="_blank" rel="noreferrer">
+          <span>@artelab.estudio</span>
+          <b>ver perfil ↗</b>
+        </a>
+      </section>
+
+      <section id="contacto" class="contact">
+        <div class="contact-sun" aria-hidden="true"></div>
+        <p class="eyebrow"><span></span> ¿LISTO PARA CREAR?</p>
+        <h2>Reserva hoy y<br /><em>regálale creatividad.</em></h2>
+        <div class="hero-actions contact-actions">
+          <a class="contact-button" href="https://wa.me/593990345149" target="_blank" rel="noreferrer">
+            WhatsApp <span>↗</span>
+          </a>
+          <a class="ghost-link on-blue" href="tree/">Ver todos los links</a>
+        </div>
+        <p class="contact-note">
+          Escríbenos por DM o WhatsApp<br />
+          <a href="https://www.instagram.com/artelab.estudio" target="_blank" rel="noreferrer">@artelab.estudio</a>
+          · 099 034 5149
+        </p>
+      </section>
+    </main>
+
+    <footer>
+      <a class="brand" href="#inicio" aria-label="Artelab inicio">
+        <img src="assets/logo.png" alt="" class="brand-logo small" width="48" height="48" />
+        <span class="brand-text"><b>ARTE</b><em>LAB</em></span>
+      </a>
+      <div class="footer-copy">
+        <p>Arte, juego y educación.<br />Portal al Sol – Vía a la Costa.</p>
+        <p class="fermenta-note">
+          Esto es un demo comercial de Fermenta para este negocio con mucho esfuerzo, en el caso de ser rechazado completamente solicitar por favor darlo de baja al número
+          <a href="https://wa.me/593969088646">0969088646</a>
+          —
+          <a href="https://fermenta.online" target="_blank" rel="noreferrer">fermenta.online</a>
+        </p>
+      </div>
+      <span>© 2026</span>
+    </footer>
+
+    <a
+      class="wa-float"
+      href="https://wa.me/593990345149?text=Hola%20Artelab%2C%20quiero%20más%20información"
+      target="_blank"
+      rel="noreferrer"
+      aria-label="Escribir por WhatsApp"
+    >
+      <svg viewBox="0 0 32 32" aria-hidden="true" width="28" height="28">
+        <path
+          fill="#fff"
+          d="M16.04 3C9.4 3 4 8.3 4 14.82c0 2.1.56 4.14 1.62 5.95L4 29l8.43-2.2a12.2 12.2 0 0 0 3.6.54h.01c6.64 0 12.04-5.3 12.04-11.82C28.08 8.3 22.68 3 16.04 3zm0 21.58h-.01a10.1 10.1 0 0 1-5.15-1.41l-.37-.22-5 .1.1-5.16-.24-.38a10.1 10.1 0 0 1-1.57-5.4c0-5.55 4.6-10.07 10.25-10.07 2.74 0 5.31 1.05 7.25 2.96a9.9 9.9 0 0 1 3 7.11c0 5.55-4.6 10.07-10.26 10.07zm5.63-7.55c-.31-.15-1.82-.9-2.1-1-.28-.1-.49-.15-.7.15-.2.31-.8 1-.98 1.2-.18.2-.36.23-.67.08-.31-.15-1.31-.48-2.5-1.54-.92-.82-1.55-1.84-1.73-2.15-.18-.31-.02-.48.14-.63.14-.14.31-.36.46-.54.15-.18.2-.31.31-.51.1-.2.05-.38-.03-.54-.08-.15-.7-1.68-.96-2.3-.25-.6-.51-.52-.7-.53h-.6c-.2 0-.54.08-.82.38-.28.31-1.08 1.05-1.08 2.56s1.1 2.97 1.26 3.18c.15.2 2.16 3.3 5.24 4.62.73.32 1.3.5 1.75.64.73.23 1.4.2 1.93.12.59-.09 1.82-.74 2.08-1.46.26-.72.26-1.33.18-1.46-.08-.13-.28-.2-.59-.36z"
+        />
+      </svg>
+    </a>
+
+    <script src="script.js"></script>
+  </body>
+</html>
