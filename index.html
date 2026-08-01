@@ -1,6 +1,23 @@
 <!doctype html>
 <html lang="es">
   <head>
+    <script>
+      (function () {
+        var path = location.pathname.replace(/\\/g, "/");
+        var base;
+        if (/github\.io$/i.test(location.hostname)) {
+          var repo = path.split("/").filter(Boolean)[0] || "";
+          base = repo ? "/" + repo + "/" : "/";
+        } else if (/\/tree(\/|$)/i.test(path)) {
+          base = "../";
+        } else {
+          base = "./";
+        }
+        var el = document.createElement("base");
+        el.href = base;
+        document.head.insertBefore(el, document.head.firstChild);
+      })();
+    </script>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="description" content="Artelab Estudio — juego, arte y educación. Clases de pintura, plastilina y talleres creativos." />

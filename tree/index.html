@@ -1,6 +1,23 @@
 <!doctype html>
 <html lang="es">
   <head>
+    <script>
+      (function () {
+        var path = location.pathname.replace(/\\/g, "/");
+        var base;
+        if (/github\.io$/i.test(location.hostname)) {
+          var repo = path.split("/").filter(Boolean)[0] || "";
+          base = repo ? "/" + repo + "/" : "/";
+        } else if (/\/tree(\/|$)/i.test(path)) {
+          base = "../";
+        } else {
+          base = "./";
+        }
+        var el = document.createElement("base");
+        el.href = base;
+        document.head.insertBefore(el, document.head.firstChild);
+      })();
+    </script>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="description" content="Links de Artelab Estudio — Instagram y WhatsApp." />
@@ -8,18 +25,18 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Raleway:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
-    <link rel="stylesheet" href="../styles.css" />
-    <link rel="icon" href="../assets/logo.png" type="image/png" />
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="icon" href="assets/logo.png" type="image/png" />
   </head>
   <body class="tree-page">
     <div class="paint-splash splash-a" aria-hidden="true"></div>
     <div class="paint-splash splash-b" aria-hidden="true"></div>
 
     <main class="tree-wrap">
-      <a class="tree-home" href="../">← Volver al sitio</a>
+      <a class="tree-home" href="./">← Volver al sitio</a>
 
       <header class="tree-header reveal in-view">
-        <img src="../assets/logo.png" alt="Artelab Estudio" class="tree-logo" width="140" height="140" />
+        <img src="assets/logo.png" alt="Artelab Estudio" class="tree-logo" width="140" height="140" />
         <h1>ARTELAB ESTUDIO</h1>
         <p>Juego, arte y educación</p>
       </header>
@@ -54,6 +71,6 @@
       </p>
     </main>
 
-    <script src="../script.js"></script>
+    <script src="script.js"></script>
   </body>
 </html>
